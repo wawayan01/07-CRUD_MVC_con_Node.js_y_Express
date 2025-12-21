@@ -1,0 +1,20 @@
+{
+  "name": "aallan_crud_node.js-01-servidor_web_con_node.js_y_express",
+  "version": "1.0.0",
+  "description": "01-servidor_web_con_node.js_y_express",
+  "license": "MIT",
+  "author": "Aallan Cedeño",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
