@@ -1,7 +1,7 @@
 {
-  "name": "aallan_crud_node.js-01-servidor_web_con_node.js_y_express",
+  "name": "aallan_crud_node.js-02-rutas_con_node.js_y_express",
   "version": "1.0.0",
-  "description": "01-servidor_web_con_node.js_y_express",
+  "description": "02-rutas_con_node.js_y_express",
   "license": "MIT",
   "author": "Aallan Cedeño",
   "type": "commonjs",
