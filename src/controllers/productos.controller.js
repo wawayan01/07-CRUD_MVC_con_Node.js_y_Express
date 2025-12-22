@@ -10,7 +10,7 @@
 const show =  (req, res) => {
     fetch('https://fakestoreapi.com/products/' + req.params.id)
       .then(res => res.json())
-      .then((producto) => res.send(producto));
+      .then((producto) => res.render("producto", { producto }));
 }
 
 
