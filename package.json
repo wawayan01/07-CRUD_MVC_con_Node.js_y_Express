@@ -1,7 +1,7 @@
 {
-  "name": "aallan_crud_node.js-03-controladores_con_node.js_y_express",
+  "name": "aallan_crud_node.js-04-vistas_con_node.js_y_express",
   "version": "1.0.0",
-  "description": "03-controladores_con_node.js_y_express",
+  "description": "04-vistas_con_node.js_y_express",
   "license": "MIT",
   "author": "Aallan Cedeño",
   "type": "commonjs",
@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
     "express": "^5.2.1"
   },
   "devDependencies": {

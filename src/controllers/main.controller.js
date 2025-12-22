@@ -1,7 +1,7 @@
-//const path = require("path");
+const path = require("path");
 
 const index = (req, res) =>{
-    res.send("Hola Mundo!!");
+   res.sendFile(path.resolve(__dirname, "../../private/index.html"));
 
 };
 
