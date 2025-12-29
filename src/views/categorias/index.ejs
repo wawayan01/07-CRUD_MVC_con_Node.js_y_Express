@@ -1,0 +1,48 @@
+<h1>CATEGORIAS</h1>
+
+<a href="/categorias/create" class="button">Crear Categorias</a>
+<button class="buttonp" onclick = "location.href = '/categorias/create'" type = "button"><span>Crear Categorias</span></button>
+<table>
+    <thead>
+        <tr>
+            <th>
+                ID
+            </th>
+            <th>
+                Descripcion
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <% categorias.forEach(categorias => { %>
+            <tr>
+                <td><%= categorias.id %></td>
+                <td><%= categorias.nombre %></td>
+                <td>
+                    <button class="btn info" onclick = "location.href = 'categorias/<%= categorias.id %>'" type = "button">
+                        Ver
+                    </button>
+                    <button class="btn success" onclick = "location.href = 'categorias/<%= categorias.id %>/edit'" type = "button">
+                        Editar
+                    </button>
+                </td>
+                <td>
+                    <form class="form-delete" action="/categorias/<%= categorias.id %>?_method=DELETE" method="post">
+                        <button class="btn danger" type = "submit">Borrar</button>
+                    </form>
+                </td>
+            </tr>
+        <% }) %>
+    </tbody>
+</table>
+
+<script>
+    document.addEventListener("submit", (event) =>{
+        event.preventDefault();
+        if (event.target.classList.contains("form-delete")){
+            if (confirm(" ¿Esta seguro?")) {
+                event.target.submit();
+            }
+        }
+    })
+</script>
